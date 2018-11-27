@@ -1,3 +1,3 @@
 | メソッド |  URL   | 内容        |  パラメーター |
 | :------: | :----: | :---------- | :----: |
-|   GET    | /tweet | Tweetを取得 | id: Twitter_Screen_name(String型) |
+|   GET    | /api/v1/tweet | Tweetを取得 | id: Twitter_Screen_name(String型) |
